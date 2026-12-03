@@ -1,0 +1,1976 @@
+<!DOCTYPE html>
+<html lang="ru"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxNDEwOTY4MjQxODMzOTE1NDA5MiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzQwMWNkMDEyM2ExYzg0NjdfMjExZmQ5Y2JfaW5kZXguaHRtbC00OTMifSwiZXhwIjoxNzk2Mjg1ODkyLCJpYXQiOjE3OTYyODIyOTIsImFsZyI6IlJTMjU2In0.hvVIn6lTqen3nXZgI21Xoi9hJBAeof4NEbx4aTZmkuTPslXZoFlSEyTFTDmHt44U0-cZsrm-Cw-6cSJa3zyzJiaIJ0V5EkHJa4qa3jfs9RTqslIam4w9qd2gL_3tGkqiZcTS6hTM7S1zmnNAUnFDAKBUrKqpeEUvjTm4goxgOQiAz09dd1Yad1V7gy3d39SV2l96pfQHW-JwVqRjfIqxPcW8FQH14f0jCxeA2eGtJNncXsCnnPvxYYsU9JrSYX_Hvmv0L76IWICJzwPjBLeoq8jxa7qTHndTu8JhLlpw6W2rMVtdAYyhPViLPdVzsOTBo3DYUUAV7LnhlOkRn3qJIA","c_401cd0123a1c8467_211fd9cb_index.html-493")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>С любовью, для самого лучшего папы! С днем рождения</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #12100e;
+      --bg-card: #1c1815;
+      --accent: #e5a95e;
+      --accent-soft: rgba(229, 169, 94, 0.16);
+      --text-main: #f5efe6;
+      --text-muted: #a89b8c;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .font-serif-display {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Subtle warm ambient glow */
+    .ambient-bg {
+      background:
+        radial-gradient(circle at 20% 15%, rgba(229, 169, 94, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(196, 120, 62, 0.10) 0%, transparent 50%),
+        #12100e;
+    }
+
+    /* Slide animations */
+    @keyframes kenBurns {
+      0% {
+        transform: scale(1) translate(0, 0);
+      }
+      100% {
+        transform: scale(1.07) translate(-1%, -1%);
+      }
+    }
+
+    .anim-kenburns {
+      animation: kenBurns 8s ease-out forwards;
+    }
+
+    @keyframes fadeSlideIn {
+      from {
+        opacity: 0;
+        transform: scale(0.985);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .anim-fade {
+      animation: fadeSlideIn 0.65s ease-out forwards;
+    }
+
+    @keyframes slideLeftIn {
+      from {
+        opacity: 0;
+        transform: translateX(28px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .anim-slide {
+      animation: slideLeftIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Custom scrollbar for thumbnails */
+    .thumb-strip::-webkit-scrollbar {
+      height: 6px;
+    }
+    .thumb-strip::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 999px;
+    }
+    .thumb-strip::-webkit-scrollbar-thumb {
+      background: rgba(229, 169, 94, 0.35);
+      border-radius: 999px;
+    }
+
+    /* Equalizer bars for music indicator */
+    @keyframes eqBar {
+      0%, 100% { height: 4px; }
+      50% { height: 16px; }
+    }
+    .eq-playing .eq-1 { animation: eqBar 0.7s ease-in-out infinite; }
+    .eq-playing .eq-2 { animation: eqBar 0.55s ease-in-out 0.15s infinite; }
+    .eq-playing .eq-3 { animation: eqBar 0.8s ease-in-out 0.3s infinite; }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.bottom-0{bottom:0px}.left-0{left:0px}.left-3{left:0.75rem}.left-4{left:1rem}.right-0{right:0px}.right-3{right:0.75rem}.right-4{right:1rem}.top-0{top:0px}.top-1\/2{top:50%}.top-3\.5{top:0.875rem}.top-4{top:1rem}.z-20{z-index:20}.z-30{z-index:30}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-8{margin-bottom:2rem}.mt-6{margin-top:1.5rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[16\/10\]{aspect-ratio:16/10}.h-1{height:0.25rem}.h-1\.5{height:0.375rem}.h-10{height:2.5rem}.h-16{height:4rem}.h-2\.5{height:0.625rem}.h-20{height:5rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.h-14{height:3.5rem}.max-h-\[90vh\]{max-height:90vh}.min-h-screen{min-height:100vh}.w-0\.5{width:0.125rem}.w-10{width:2.5rem}.w-16{width:4rem}.w-20{width:5rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.max-w-\[160px\]{max-width:160px}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.list-inside{list-style-position:inside}.list-decimal{list-style-type:decimal}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.border-amber-400\/25{border-color:rgb(251 191 36 / 0.25)}.border-amber-400\/30{border-color:rgb(251 191 36 / 0.3)}.border-amber-400\/35{border-color:rgb(251 191 36 / 0.35)}.border-amber-400\/40{border-color:rgb(251 191 36 / 0.4)}.border-transparent{border-color:transparent}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/15{border-color:rgb(255 255 255 / 0.15)}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.bg-\[\#12100e\]\/80{background-color:rgb(18 16 14 / 0.8)}.bg-\[\#14110f\]{--tw-bg-opacity:1;background-color:rgb(20 17 15 / var(--tw-bg-opacity, 1))}.bg-\[\#181411\]{--tw-bg-opacity:1;background-color:rgb(24 20 17 / var(--tw-bg-opacity, 1))}.bg-\[\#1c1815\]{--tw-bg-opacity:1;background-color:rgb(28 24 21 / var(--tw-bg-opacity, 1))}.bg-\[\#1c1815\]\/90{background-color:rgb(28 24 21 / 0.9)}.bg-\[\#231d18\]\/95{background-color:rgb(35 29 24 / 0.95)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-amber-500\/10{background-color:rgb(245 158 11 / 0.1)}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-amber-500\/25{background-color:rgb(245 158 11 / 0.25)}.bg-amber-500\/5{background-color:rgb(245 158 11 / 0.05)}.bg-black\/25{background-color:rgb(0 0 0 / 0.25)}.bg-black\/30{background-color:rgb(0 0 0 / 0.3)}.bg-black\/50{background-color:rgb(0 0 0 / 0.5)}.bg-black\/55{background-color:rgb(0 0 0 / 0.55)}.bg-black\/75{background-color:rgb(0 0 0 / 0.75)}.bg-transparent{background-color:transparent}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-white\/5{background-color:rgb(255 255 255 / 0.05)}.bg-gradient-to-t{background-image:linear-gradient(to top, var(--tw-gradient-stops))}.from-black\/90{--tw-gradient-from:rgb(0 0 0 / 0.9) var(--tw-gradient-from-position);--tw-gradient-to:rgb(0 0 0 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-black\/55{--tw-gradient-to:rgb(0 0 0 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(0 0 0 / 0.55) var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-transparent{--tw-gradient-to:transparent var(--tw-gradient-to-position)}.object-contain{object-fit:contain}.object-cover{object-fit:cover}.p-1{padding:0.25rem}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.p-3\.5{padding:0.875rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-7{padding-left:1.75rem;padding-right:1.75rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.pb-1{padding-bottom:0.25rem}.pb-5{padding-bottom:1.25rem}.pt-12{padding-top:3rem}.pt-3{padding-top:0.75rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[11px\]{font-size:11px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-\[0\.2em\]{letter-spacing:0.2em}.text-\[\#12100e\]{--tw-text-opacity:1;color:rgb(18 16 14 / var(--tw-text-opacity, 1))}.text-\[\#a89b8c\]{--tw-text-opacity:1;color:rgb(168 155 140 / var(--tw-text-opacity, 1))}.text-\[\#a89b8c\]\/80{color:rgb(168 155 140 / 0.8)}.text-\[\#d6ccc0\]{--tw-text-opacity:1;color:rgb(214 204 192 / var(--tw-text-opacity, 1))}.text-\[\#f5efe6\]{--tw-text-opacity:1;color:rgb(245 239 230 / var(--tw-text-opacity, 1))}.text-amber-100{--tw-text-opacity:1;color:rgb(254 243 199 / var(--tw-text-opacity, 1))}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-amber-400\/90{color:rgb(251 191 36 / 0.9)}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-white\/85{color:rgb(255 255 255 / 0.85)}.text-red-400{--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.accent-amber-400{accent-color:#fbbf24}.opacity-65{opacity:0.65}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-amber-500\/20{--tw-shadow-color:rgb(245 158 11 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-amber-400\/30{--tw-ring-color:rgb(251 191 36 / 0.3)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-100{transition-duration:100ms}.hover\:bg-amber-400:hover{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-500\/25:hover{background-color:rgb(245 158 11 / 0.25)}.hover\:bg-amber-500\/30:hover{background-color:rgb(245 158 11 / 0.3)}.hover\:bg-black\/75:hover{background-color:rgb(0 0 0 / 0.75)}.hover\:bg-white\/10:hover{background-color:rgb(255 255 255 / 0.1)}.hover\:bg-white\/15:hover{background-color:rgb(255 255 255 / 0.15)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-red-300:hover{--tw-text-opacity:1;color:rgb(252 165 165 / var(--tw-text-opacity, 1))}.hover\:opacity-100:hover{opacity:1}.focus\:border-amber-400:focus{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-\[0\.99\]:active{--tw-scale-x:0.99;--tw-scale-y:0.99;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:block{display:block}.sm\:inline{display:inline}.sm\:aspect-\[16\/9\]{aspect-ratio:16/9}.sm\:h-12{height:3rem}.sm\:h-16{height:4rem}.sm\:w-12{width:3rem}.sm\:w-20{width:5rem}.sm\:w-auto{width:auto}.sm\:w-24{width:6rem}.sm\:max-w-\[210px\]{max-width:210px}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:p-10{padding:2.5rem}.sm\:p-12{padding:3rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:px-8{padding-left:2rem;padding-right:2rem}.sm\:py-8{padding-top:2rem;padding-bottom:2rem}.sm\:pb-6{padding-bottom:1.5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:justify-end{justify-content:flex-end}}</style></head>
+<body class="ambient-bg flex flex-col min-h-screen">
+
+  <!-- =====================================================================
+       КОНФИГУРАЦИЯ ДЛЯ GITHUB PAGES
+       Загрузите свои фото в папку `photos/` и музыку `music.mp3` в репозиторий,
+       затем при необходимости измените подписи и названия файлов ниже.
+       ===================================================================== -->
+  <script id="gift-config-script">
+    const GIFT_CONFIG = {
+      "title": "С любовью, для самого лучшего папы! С днем рождения",
+      "subtitle": "Наши тёплые моменты, улыбки и истории, которые навсегда в сердце",
+      "authorSign": "Твой ребёнок",
+      "musicSrc": "music.mp3",
+      "musicTitle": "v14044g50000d7osdcvog65pc9pi8r10 (video-converter.com)",
+      "slideDurationSec": 5,
+      "transitionStyle": "slide",
+      "slides": [
+            {
+                  "id": 1,
+                  "src": "photos/1.jpg",
+                  "date": "Фото 1",
+                  "title": "IMG_5859",
+                  "caption": "Тёплое воспоминание вместе с папой"
+            },
+            {
+                  "id": 2,
+                  "src": "photos/2.jpg",
+                  "date": "Фото 2",
+                  "title": "IMG_5860",
+                  "caption": "Тёплое воспоминание вместе с папой"
+            },
+            {
+                  "id": 3,
+                  "src": "photos/3.jpg",
+                  "date": "Фото 3",
+                  "title": "IMG_5861",
+                  "caption": "Тёплое воспоминание вместе с папой"
+            },
+            {
+                  "id": 4,
+                  "src": "photos/4.jpg",
+                  "date": "Фото 4",
+                  "title": "IMG_5862",
+                  "caption": "Тёплое воспоминание вместе с папой"
+            },
+            {
+                  "id": 5,
+                  "src": "photos/5.jpg",
+                  "date": "Фото 5",
+                  "title": "IMG_5863",
+                  "caption": "Тёплое воспоминание вместе с папой"
+            },
+            {
+                  "id": 6,
+                  "src": "photos/6.jpg",
+                  "date": "Фото 6",
+                  "title": "IMG_5864",
+                  "caption": "Тёплое воспоминание вместе с папой"
+            },
+            {
+                  "id": 7,
+                  "src": "photos/7.jpg",
+                  "date": "Фото 7",
+                  "title": "IMG_5865",
+                  "caption": "Тёплое воспоминание вместе с папой"
+            }
+      ]
+};
+  </script>
+
+  <!-- Toast notification -->
+  <div id="toast" class="fixed top-4 right-4 z-50 max-w-sm rounded-xl border border-amber-400/30 bg-[#231d18]/95 px-4 py-3 text-sm text-amber-100 shadow-2xl backdrop-blur-md transition-all hidden">Изменения применены</div>
+
+  <!-- Top Navigation / Header -->
+  <header class="w-full border-b border-white/10 bg-[#12100e]/80 backdrop-blur-md sticky top-0 z-30">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-amber-500/15 text-amber-400 border border-amber-400/25">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+        </div>
+        <div class="truncate">
+          <h1 id="headerTitle" class="truncate text-sm sm:text-base font-semibold text-[#f5efe6]">С любовью, для самого лучшего папы! С днем рождения</h1>
+          <p class="text-xs text-[#a89b8c] hidden sm:block">Персональное слайд-шоу для GitHub Pages</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <!-- Music quick pill -->
+        <button id="headerMusicBtn" type="button" class="flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-xs sm:text-sm font-medium text-[#f5efe6] hover:bg-white/10 transition" title="Включить или выключить музыку">
+          <span id="eqIndicator" class="flex items-end gap-0.5 h-4 w-3.5 justify-center eq-playing">
+            <span class="eq-1 w-0.5 h-1.5 bg-amber-400 rounded-full"></span>
+            <span class="eq-2 w-0.5 h-2.5 bg-amber-400 rounded-full"></span>
+            <span class="eq-3 w-0.5 h-1.5 bg-amber-400 rounded-full"></span>
+          </span>
+          <span id="headerMusicLabel" class="hidden sm:inline">Пауза</span>
+        </button>
+
+        <!-- Customize & GitHub Guide -->
+        <button id="openSettingsBtn" type="button" class="flex items-center gap-1.5 rounded-xl border border-amber-400/30 bg-amber-500/15 px-3 py-2 text-xs sm:text-sm font-medium text-amber-200 hover:bg-amber-500/25 transition">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+          </svg>
+          <span>Фото и музыка</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 flex flex-col items-center justify-center px-4 py-5 sm:py-8">
+    <!-- COVER / INTRO SCREEN -->
+    <section id="coverScreen" class="w-full max-w-2xl text-center rounded-3xl border border-white/10 bg-[#1c1815]/90 p-7 sm:p-12 shadow-2xl backdrop-blur-md hidden">
+      <div class="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-500/15 text-amber-400 border border-amber-400/25">
+        <svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="3"></rect>
+          <circle cx="8.5" cy="10.5" r="1.5"></circle>
+          <path d="M21 15l-5-5L5 19"></path>
+        </svg>
+      </div>
+      <p class="mb-2 text-xs uppercase tracking-[0.2em] text-amber-400/90 font-semibold">Особенный подарок</p>
+      <h2 id="coverTitle" class="font-serif-display text-3xl sm:text-5xl font-bold text-[#f5efe6] leading-tight mb-4">С любовью, для самого лучшего папы! С днем рождения</h2>
+      <p id="coverSubtitle" class="text-sm sm:text-base text-[#a89b8c] max-w-lg mx-auto mb-8 leading-relaxed">Наши тёплые моменты, улыбки и истории, которые навсегда в сердце</p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+        <button id="startGiftBtn" type="button" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-2xl bg-amber-500 px-7 py-3.5 text-sm sm:text-base font-semibold text-[#12100e] shadow-lg shadow-amber-500/20 hover:bg-amber-400 active:scale-[0.99] transition">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5v14l11-7z"></path>
+          </svg>
+          <span>Открыть подарок и включить музыку</span>
+        </button>
+        <button id="coverUploadBtn" type="button" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-2xl border border-white/15 bg-white/5 px-5 py-3.5 text-sm font-medium text-[#f5efe6] hover:bg-white/10 transition">
+          <svg class="h-4 w-4 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="17 8 12 3 7 8"></polyline>
+            <line x1="12" y1="3" x2="12" y2="15"></line>
+          </svg>
+          <span>Добавить свои фото и MP3</span>
+        </button>
+      </div>
+
+      <p class="mt-6 text-xs text-[#a89b8c]/80">
+        Подсказка: в режиме предпросмотра можно сразу загрузить свои фото и песню, а для GitHub просто положите файлы рядом с <code class="text-amber-300">index.html</code>.
+      </p>
+    </section>
+
+    <!-- SLIDESHOW SCREEN -->
+    <section id="slideshowScreen" class="w-full max-w-5xl flex-col gap-4 flex">
+      <!-- Stage Card -->
+      <div id="stageContainer" class="relative overflow-hidden rounded-3xl border border-white/10 bg-[#1c1815] shadow-2xl">
+        <!-- Progress bar at top -->
+        <div class="absolute top-0 left-0 right-0 z-20 h-1 bg-white/10">
+          <div id="slideProgressBar" class="h-full bg-amber-400 transition-all duration-100" style="width: 22%;"></div>
+        </div>
+
+        <!-- Top overlay badges -->
+        <div class="absolute top-3.5 left-4 right-4 z-20 flex items-center justify-between gap-2 pointer-events-none">
+          <span id="slideCounterBadge" class="rounded-full bg-black/55 px-3 py-1 text-xs font-medium text-amber-100 backdrop-blur-md border border-white/10">2 / 7</span>
+          <div class="flex items-center gap-2 pointer-events-auto">
+            <button id="backToCoverBtn" type="button" class="rounded-full bg-black/55 px-3 py-1 text-xs font-medium text-white/85 hover:text-white hover:bg-black/75 backdrop-blur-md border border-white/10 transition">
+              Обложка
+            </button>
+            <button id="fullscreenBtn" type="button" class="rounded-full bg-black/55 p-1.5 text-white/85 hover:text-white hover:bg-black/75 backdrop-blur-md border border-white/10 transition" title="На весь экран">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <polyline points="9 21 3 21 3 15"></polyline>
+                <line x1="21" y1="3" x2="14" y2="10"></line>
+                <line x1="3" y1="21" x2="10" y2="14"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Photo / Fallback viewport -->
+        <div class="relative aspect-[16/10] sm:aspect-[16/9] w-full overflow-hidden bg-[#14110f] flex items-center justify-center">
+          <img id="slideImage" src="blob:https://11mhbqwcji5udfwajnzeys4k2cvcha9hncba3merwiecn12ozr-h1033611866.scf.usercontent.goog/254f9b2e-3adc-4c05-9682-d31e2aaa9a17" alt="Фотография воспоминания" class="h-full w-full object-contain select-none anim-slide">
+
+          <!-- Styled Fallback when local photo file is not yet added -->
+          <div id="slidePlaceholder" class="hidden flex-col items-center justify-center text-center p-6 sm:p-10 max-w-md">
+            <div class="mb-4 flex h-20 w-20 items-center justify-center rounded-3xl border border-amber-400/25 bg-amber-500/10 text-amber-400">
+              <svg class="h-10 w-10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                <circle cx="12" cy="13" r="4"></circle>
+              </svg>
+            </div>
+            <span id="placeholderFileLabel" class="mb-2 inline-block rounded-full border border-amber-400/30 bg-amber-500/10 px-3 py-0.5 text-xs font-mono text-amber-300">
+              photos/1.jpg
+            </span>
+            <p class="text-sm text-[#f5efe6] font-medium mb-1">Место для вашей фотографии</p>
+            <p class="text-xs text-[#a89b8c] leading-relaxed mb-4">
+              Загрузите фото через кнопку «Фото и музыка» для предпросмотра или положите файл с этим именем в папку <code class="text-amber-300">photos/</code> на GitHub.
+            </p>
+            <button id="placeholderQuickUpload" type="button" class="rounded-xl bg-amber-500/20 border border-amber-400/40 px-4 py-2 text-xs font-semibold text-amber-200 hover:bg-amber-500/30 transition">
+              Выбрать фото с устройства
+            </button>
+          </div>
+
+          <!-- Left / Right Nav Arrows -->
+          <button id="prevSlideBtn" type="button" aria-label="Предыдущий слайд" class="absolute left-3 top-1/2 -translate-y-1/2 z-20 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-black/50 text-white hover:bg-black/75 border border-white/15 backdrop-blur-md transition">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <button id="nextSlideBtn" type="button" aria-label="Следующий слайд" class="absolute right-3 top-1/2 -translate-y-1/2 z-20 flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-black/50 text-white hover:bg-black/75 border border-white/15 backdrop-blur-md transition">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+
+          <!-- Caption Gradient Overlay -->
+          <div class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/55 to-transparent px-5 pt-12 pb-5 sm:px-8 sm:pb-6">
+            <div class="flex flex-wrap items-center gap-2 mb-1.5">
+              <span id="slideDateBadge" class="rounded-md bg-amber-500/25 px-2.5 py-0.5 text-xs font-semibold text-amber-200 border border-amber-400/30">Фото 2</span>
+            </div>
+            <h3 id="slideTitle" class="font-serif-display text-xl sm:text-2xl font-bold text-white mb-1">IMG_5860</h3>
+            <p id="slideCaption" class="text-xs sm:text-sm text-white/85 max-w-2xl leading-relaxed">Тёплое воспоминание вместе с папой</p>
+          </div>
+        </div>
+
+        <!-- Bottom Control Bar: Playback & Audio -->
+        <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 border-t border-white/10 bg-[#181411] px-4 py-3 sm:px-6">
+          <!-- Slideshow controls -->
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="playPauseSlideBtn" type="button" class="inline-flex items-center gap-2 rounded-xl bg-amber-500 px-4 py-2 text-xs sm:text-sm font-semibold text-[#12100e] hover:bg-amber-400 transition">
+              <span id="playPauseIcon"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg></span>
+              <span id="playPauseText">Пауза</span>
+            </button>
+
+            <div class="flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/5 px-2.5 py-1.5 text-xs text-[#a89b8c]">
+              <span>Скорость:</span>
+              <select id="speedSelect" class="bg-transparent text-[#f5efe6] font-medium focus:outline-none cursor-pointer">
+                <option value="3" class="bg-[#1c1815]">3 сек</option>
+                <option value="5" selected="" class="bg-[#1c1815]">5 сек</option>
+                <option value="8" class="bg-[#1c1815]">8 сек</option>
+              </select>
+            </div>
+
+            <div class="flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/5 px-2.5 py-1.5 text-xs text-[#a89b8c]">
+              <span>Эффект:</span>
+              <select id="effectSelect" class="bg-transparent text-[#f5efe6] font-medium focus:outline-none cursor-pointer">
+                <option value="kenburns" selected="" class="bg-[#1c1815]">Кино-зум</option>
+                <option value="fade" class="bg-[#1c1815]">Плавно</option>
+                <option value="slide" class="bg-[#1c1815]">Сдвиг</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Audio Player Controls -->
+          <div class="flex items-center justify-between md:justify-end gap-3 rounded-xl border border-white/10 bg-white/5 px-3 py-1.5">
+            <button id="audioPlayBtn" type="button" class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-amber-500/20 text-amber-300 hover:bg-amber-500/30 transition" title="Воспроизвести / Пауза музыки">
+              <span id="audioBtnIcon"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg></span>
+            </button>
+            <div class="min-w-0 max-w-[160px] sm:max-w-[210px]">
+              <p id="audioTrackName" class="truncate text-xs font-medium text-[#f5efe6]">Мелодия-превью</p>
+              <p id="audioStatusText" class="truncate text-[11px] text-[#a89b8c]">Загрузите MP3 для своей песни</p>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <button id="muteBtn" type="button" class="p-1 text-[#a89b8c] hover:text-white transition" title="Выключить звук">
+                <span id="muteIcon"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></span>
+              </button>
+              <input id="volumeSlider" type="range" min="0" max="1" step="0.05" value="0.7" class="w-16 sm:w-20 accent-amber-400 cursor-pointer" aria-label="Громкость музыки">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Thumbnail Strip -->
+      <div id="thumbnailStrip" class="thumb-strip flex items-center gap-2.5 overflow-x-auto pb-1 px-1"><button type="button" class="relative shrink-0 h-14 w-20 sm:h-16 sm:w-24 rounded-xl overflow-hidden border transition border-white/10 opacity-65 hover:opacity-100 bg-[#1c1815] flex items-center justify-center"><img src="blob:https://11mhbqwcji5udfwajnzeys4k2cvcha9hncba3merwiecn12ozr-h1033611866.scf.usercontent.goog/c66f21c7-2619-495b-bbd1-9cee428ce5ae" alt="IMG_5859" class="h-full w-full object-cover"></button><button type="button" class="relative shrink-0 h-14 w-20 sm:h-16 sm:w-24 rounded-xl overflow-hidden border transition border-amber-400 ring-2 ring-amber-400/30 bg-[#1c1815] flex items-center justify-center"><img src="blob:https://11mhbqwcji5udfwajnzeys4k2cvcha9hncba3merwiecn12ozr-h1033611866.scf.usercontent.goog/254f9b2e-3adc-4c05-9682-d31e2aaa9a17" alt="IMG_5860" class="h-full w-full object-cover"></button><button type="button" class="relative shrink-0 h-14 w-20 sm:h-16 sm:w-24 rounded-xl overflow-hidden border transition border-white/10 opacity-65 hover:opacity-100 bg-[#1c1815] flex items-center justify-center"><img src="blob:https://11mhbqwcji5udfwajnzeys4k2cvcha9hncba3merwiecn12ozr-h1033611866.scf.usercontent.goog/e3ada343-4a94-41bd-a2eb-41883f25f5cc" alt="IMG_5861" class="h-full w-full object-cover"></button><button type="button" class="relative shrink-0 h-14 w-20 sm:h-16 sm:w-24 rounded-xl overflow-hidden border transition border-white/10 opacity-65 hover:opacity-100 bg-[#1c1815] flex items-center justify-center"><img src="blob:https://11mhbqwcji5udfwajnzeys4k2cvcha9hncba3merwiecn12ozr-h1033611866.scf.usercontent.goog/a9d378ee-313c-449a-8f56-c9b5209251c7" alt="IMG_5862" class="h-full w-full object-cover"></button><button type="button" class="relative shrink-0 h-14 w-20 sm:h-16 sm:w-24 rounded-xl overflow-hidden border transition border-white/10 opacity-65 hover:opacity-100 bg-[#1c1815] flex items-center justify-center"><img src="blob:https://11mhbqwcji5udfwajnzeys4k2cvcha9hncba3merwiecn12ozr-h1033611866.scf.usercontent.goog/14b9ad0b-d933-488d-be55-dba7406130ad" alt="IMG_5863" class="h-full w-full object-cover"></button><button type="button" class="relative shrink-0 h-14 w-20 sm:h-16 sm:w-24 rounded-xl overflow-hidden border transition border-white/10 opacity-65 hover:opacity-100 bg-[#1c1815] flex items-center justify-center"><img src="blob:https://11mhbqwcji5udfwajnzeys4k2cvcha9hncba3merwiecn12ozr-h1033611866.scf.usercontent.goog/9f0e17bd-5b31-44a8-a103-fce7b37f618b" alt="IMG_5864" class="h-full w-full object-cover"></button><button type="button" class="relative shrink-0 h-14 w-20 sm:h-16 sm:w-24 rounded-xl overflow-hidden border transition border-white/10 opacity-65 hover:opacity-100 bg-[#1c1815] flex items-center justify-center"><img src="blob:https://11mhbqwcji5udfwajnzeys4k2cvcha9hncba3merwiecn12ozr-h1033611866.scf.usercontent.goog/88ff9a20-4795-4529-bd5b-cd42aa650223" alt="IMG_5865" class="h-full w-full object-cover"></button></div>
+    </section>
+  </main>
+
+  <!-- Hidden HTML5 Audio element -->
+  <audio id="bgAudio" loop="" preload="auto" src="blob:https://11mhbqwcji5udfwajnzeys4k2cvcha9hncba3merwiecn12ozr-h1033611866.scf.usercontent.goog/004abcd8-6049-4695-936c-1c32bd269958"></audio>
+
+  <!-- SETTINGS & GITHUB DEPLOY MODAL -->
+  <div id="settingsModal" class="fixed inset-0 z-50 items-center justify-center bg-black/75 p-4 backdrop-blur-sm flex">
+    <div class="flex max-h-[90vh] w-full max-w-2xl flex-col overflow-hidden rounded-3xl border border-white/15 bg-[#1c1815] shadow-2xl">
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between border-b border-white/10 px-6 py-4">
+        <div>
+          <h3 class="text-lg font-bold text-[#f5efe6]">Настройка фото, музыки и GitHub</h3>
+          <p class="text-xs text-[#a89b8c]">Добавьте файлы для предпросмотра или подготовьте репозиторий</p>
+        </div>
+        <button id="closeSettingsBtn" type="button" class="rounded-xl p-2 text-[#a89b8c] hover:bg-white/10 hover:text-white transition">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Tabs -->
+      <div class="flex border-b border-white/10 px-6 gap-6 text-sm font-medium">
+        <button id="tabMediaBtn" type="button" class="border-b-2 py-3 transition border-transparent text-[#a89b8c]">1. Фото и музыка</button>
+        <button id="tabTextBtn" type="button" class="border-b-2 py-3 hover:text-white transition border-transparent text-[#a89b8c]">2. Текст и подписи</button>
+        <button id="tabGithubBtn" type="button" class="border-b-2 py-3 hover:text-white transition border-amber-400 text-amber-300">3. Как залить на GitHub</button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="flex-1 overflow-y-auto p-6 space-y-5">
+        <!-- TAB 1: MEDIA -->
+        <div id="tabMedia" class="space-y-5 hidden">
+          <div class="rounded-2xl border border-dashed border-amber-400/35 bg-amber-500/5 p-5">
+            <h4 class="text-sm font-semibold text-[#f5efe6] mb-1">Загрузить ваши фотографии</h4>
+            <p class="text-xs text-[#a89b8c] mb-3">Выберите несколько фото с устройства, чтобы сразу увидеть их в слайд-шоу.</p>
+            <label class="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-amber-500 px-4 py-2 text-xs font-semibold text-[#12100e] hover:bg-amber-400 transition">
+              <span>Выбрать фотографии</span>
+              <input id="photoUploadInput" type="file" accept="image/*" multiple="" class="hidden">
+            </label>
+          </div>
+
+          <div class="rounded-2xl border border-dashed border-white/20 bg-white/5 p-5">
+            <h4 class="text-sm font-semibold text-[#f5efe6] mb-1">Загрузить песню (MP3 / WAV / M4A)</h4>
+            <p class="text-xs text-[#a89b8c] mb-3">Если песня ещё не загружена, играет встроенная спокойная мелодия-превью.</p>
+            <label class="inline-flex cursor-pointer items-center gap-2 rounded-xl border border-white/20 bg-white/10 px-4 py-2 text-xs font-semibold text-[#f5efe6] hover:bg-white/15 transition">
+              <span>Выбрать аудиофайл</span>
+              <input id="audioUploadInput" type="file" accept="audio/*" class="hidden">
+            </label>
+          </div>
+        </div>
+
+        <!-- TAB 2: TEXTS & CAPTIONS -->
+        <div id="tabText" class="space-y-4 hidden">
+          <div class="grid gap-3 sm:grid-cols-2">
+            <div>
+              <label class="block text-xs text-[#a89b8c] mb-1">Заголовок подарка</label>
+              <input id="inputGiftTitle" type="text" class="w-full rounded-xl border border-white/15 bg-black/30 px-3 py-2 text-sm text-[#f5efe6] focus:border-amber-400 focus:outline-none">
+            </div>
+            <div>
+              <label class="block text-xs text-[#a89b8c] mb-1">Имя файла музыки для GitHub</label>
+              <input id="inputMusicSrc" type="text" class="w-full rounded-xl border border-white/15 bg-black/30 px-3 py-2 text-sm text-[#f5efe6] focus:border-amber-400 focus:outline-none">
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs text-[#a89b8c] mb-1">Тёплое вступление на обложке</label>
+            <textarea id="inputGiftSubtitle" rows="2" class="w-full rounded-xl border border-white/15 bg-black/30 px-3 py-2 text-sm text-[#f5efe6] focus:border-amber-400 focus:outline-none"></textarea>
+          </div>
+
+          <div class="border-t border-white/10 pt-3">
+            <div class="flex items-center justify-between mb-2">
+              <h4 class="text-sm font-semibold text-[#f5efe6]">Слайды и подписи</h4>
+              <button id="addSlideBtn" type="button" class="rounded-lg bg-amber-500/20 border border-amber-400/30 px-2.5 py-1 text-xs font-medium text-amber-200 hover:bg-amber-500/30 transition">
+                + Добавить слайд
+              </button>
+            </div>
+            <div id="slidesEditorList" class="space-y-3"><div class="rounded-2xl border border-white/10 bg-black/25 p-3.5 space-y-2.5"><div class="flex items-center justify-between gap-2"><span class="text-xs font-semibold text-amber-300">Слайд 1</span><button type="button" class="text-xs text-red-400 hover:text-red-300">Удалить</button></div><div class="grid gap-2 sm:grid-cols-2"><input type="text" placeholder="Дата / год (напр. 2022)" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"><input type="text" placeholder="Заголовок момента" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div><input type="text" placeholder="Тёплая подпись..." class="w-full rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div><div class="rounded-2xl border border-white/10 bg-black/25 p-3.5 space-y-2.5"><div class="flex items-center justify-between gap-2"><span class="text-xs font-semibold text-amber-300">Слайд 2</span><button type="button" class="text-xs text-red-400 hover:text-red-300">Удалить</button></div><div class="grid gap-2 sm:grid-cols-2"><input type="text" placeholder="Дата / год (напр. 2022)" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"><input type="text" placeholder="Заголовок момента" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div><input type="text" placeholder="Тёплая подпись..." class="w-full rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div><div class="rounded-2xl border border-white/10 bg-black/25 p-3.5 space-y-2.5"><div class="flex items-center justify-between gap-2"><span class="text-xs font-semibold text-amber-300">Слайд 3</span><button type="button" class="text-xs text-red-400 hover:text-red-300">Удалить</button></div><div class="grid gap-2 sm:grid-cols-2"><input type="text" placeholder="Дата / год (напр. 2022)" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"><input type="text" placeholder="Заголовок момента" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div><input type="text" placeholder="Тёплая подпись..." class="w-full rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div><div class="rounded-2xl border border-white/10 bg-black/25 p-3.5 space-y-2.5"><div class="flex items-center justify-between gap-2"><span class="text-xs font-semibold text-amber-300">Слайд 4</span><button type="button" class="text-xs text-red-400 hover:text-red-300">Удалить</button></div><div class="grid gap-2 sm:grid-cols-2"><input type="text" placeholder="Дата / год (напр. 2022)" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"><input type="text" placeholder="Заголовок момента" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div><input type="text" placeholder="Тёплая подпись..." class="w-full rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div><div class="rounded-2xl border border-white/10 bg-black/25 p-3.5 space-y-2.5"><div class="flex items-center justify-between gap-2"><span class="text-xs font-semibold text-amber-300">Слайд 5</span><button type="button" class="text-xs text-red-400 hover:text-red-300">Удалить</button></div><div class="grid gap-2 sm:grid-cols-2"><input type="text" placeholder="Дата / год (напр. 2022)" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"><input type="text" placeholder="Заголовок момента" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div><input type="text" placeholder="Тёплая подпись..." class="w-full rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div><div class="rounded-2xl border border-white/10 bg-black/25 p-3.5 space-y-2.5"><div class="flex items-center justify-between gap-2"><span class="text-xs font-semibold text-amber-300">Слайд 6</span><button type="button" class="text-xs text-red-400 hover:text-red-300">Удалить</button></div><div class="grid gap-2 sm:grid-cols-2"><input type="text" placeholder="Дата / год (напр. 2022)" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"><input type="text" placeholder="Заголовок момента" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div><input type="text" placeholder="Тёплая подпись..." class="w-full rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div><div class="rounded-2xl border border-white/10 bg-black/25 p-3.5 space-y-2.5"><div class="flex items-center justify-between gap-2"><span class="text-xs font-semibold text-amber-300">Слайд 7</span><button type="button" class="text-xs text-red-400 hover:text-red-300">Удалить</button></div><div class="grid gap-2 sm:grid-cols-2"><input type="text" placeholder="Дата / год (напр. 2022)" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"><input type="text" placeholder="Заголовок момента" class="rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div><input type="text" placeholder="Тёплая подпись..." class="w-full rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none"></div></div>
+          </div>
+        </div>
+
+        <!-- TAB 3: GITHUB INSTRUCTIONS -->
+        <div id="tabGithub" class="space-y-4 text-sm text-[#d6ccc0]">
+          <div class="rounded-2xl border border-white/10 bg-black/25 p-4 space-y-2.5">
+            <h4 class="font-semibold text-amber-300">Как опубликовать подарок на GitHub Pages:</h4>
+            <ol class="list-decimal list-inside space-y-2 text-xs sm:text-sm leading-relaxed">
+              <li>Создайте новый публичный репозиторий на GitHub (например, <code class="text-amber-200">dad-gift</code>).</li>
+              <li>Загрузите этот файл в корень репозитория с именем <code class="text-amber-200">index.html</code>.</li>
+              <li>Создайте папку <code class="text-amber-200">photos</code> и загрузите туда ваши фото (<code class="text-amber-200">1.jpg</code>, <code class="text-amber-200">2.jpg</code> и т.д.).</li>
+              <li>Загрузите любимую песню в корень репозитория под именем <code class="text-amber-200">music.mp3</code>.</li>
+              <li>Откройте <strong>Settings → Pages → Branch: main</strong> и сохраните — через минуту подарок будет открываться по ссылке!</li>
+            </ol>
+          </div>
+
+          <div class="rounded-2xl border border-amber-400/25 bg-amber-500/10 p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+            <div>
+              <p class="text-xs font-semibold text-amber-200">Экспорт настроенного файла</p>
+              <p class="text-xs text-[#a89b8c]">Скачайте <code class="text-amber-200">index.html</code> с вашими новыми подписями и списком слайдов.</p>
+            </div>
+            <button id="downloadHtmlBtn" type="button" class="shrink-0 rounded-xl bg-amber-500 px-4 py-2 text-xs font-semibold text-[#12100e] hover:bg-amber-400 transition">
+              Скачать index.html
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="flex items-center justify-end gap-2 border-t border-white/10 px-6 py-3.5 bg-[#181411]">
+        <button id="saveSettingsBtn" type="button" class="rounded-xl bg-amber-500 px-5 py-2 text-sm font-semibold text-[#12100e] hover:bg-amber-400 transition">
+          Готово
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Deep copy config into mutable app state
+      let state = {
+        title: GIFT_CONFIG.title,
+        subtitle: GIFT_CONFIG.subtitle,
+        musicSrc: GIFT_CONFIG.musicSrc,
+        musicTitle: GIFT_CONFIG.musicTitle,
+        slideDurationSec: GIFT_CONFIG.slideDurationSec || 5,
+        transitionStyle: GIFT_CONFIG.transitionStyle || "kenburns",
+        slides: GIFT_CONFIG.slides.map((s) => ({ ...s })),
+        currentIndex: 0,
+        isPlayingSlide: false,
+        isMusicPlaying: false,
+        usingFallbackSynth: false,
+        localAudioUrl: null,
+        hasShownConfetti: false
+      };
+
+      // DOM elements
+      const coverScreen = document.getElementById("coverScreen");
+      const slideshowScreen = document.getElementById("slideshowScreen");
+      const headerTitle = document.getElementById("headerTitle");
+      const coverTitle = document.getElementById("coverTitle");
+      const coverSubtitle = document.getElementById("coverSubtitle");
+
+      const startGiftBtn = document.getElementById("startGiftBtn");
+      const coverUploadBtn = document.getElementById("coverUploadBtn");
+      const backToCoverBtn = document.getElementById("backToCoverBtn");
+      const fullscreenBtn = document.getElementById("fullscreenBtn");
+      const stageContainer = document.getElementById("stageContainer");
+
+      const slideImage = document.getElementById("slideImage");
+      const slidePlaceholder = document.getElementById("slidePlaceholder");
+      const placeholderFileLabel = document.getElementById("placeholderFileLabel");
+      const placeholderQuickUpload = document.getElementById("placeholderQuickUpload");
+      const slideCounterBadge = document.getElementById("slideCounterBadge");
+      const slideDateBadge = document.getElementById("slideDateBadge");
+      const slideTitle = document.getElementById("slideTitle");
+      const slideCaption = document.getElementById("slideCaption");
+      const slideProgressBar = document.getElementById("slideProgressBar");
+
+      const prevSlideBtn = document.getElementById("prevSlideBtn");
+      const nextSlideBtn = document.getElementById("nextSlideBtn");
+      const playPauseSlideBtn = document.getElementById("playPauseSlideBtn");
+      const playPauseIcon = document.getElementById("playPauseIcon");
+      const playPauseText = document.getElementById("playPauseText");
+      const speedSelect = document.getElementById("speedSelect");
+      const effectSelect = document.getElementById("effectSelect");
+      const thumbnailStrip = document.getElementById("thumbnailStrip");
+
+      const bgAudio = document.getElementById("bgAudio");
+      const headerMusicBtn = document.getElementById("headerMusicBtn");
+      const headerMusicLabel = document.getElementById("headerMusicLabel");
+      const eqIndicator = document.getElementById("eqIndicator");
+      const audioPlayBtn = document.getElementById("audioPlayBtn");
+      const audioBtnIcon = document.getElementById("audioBtnIcon");
+      const audioTrackName = document.getElementById("audioTrackName");
+      const audioStatusText = document.getElementById("audioStatusText");
+      const muteBtn = document.getElementById("muteBtn");
+      const muteIcon = document.getElementById("muteIcon");
+      const volumeSlider = document.getElementById("volumeSlider");
+
+      const settingsModal = document.getElementById("settingsModal");
+      const openSettingsBtn = document.getElementById("openSettingsBtn");
+      const closeSettingsBtn = document.getElementById("closeSettingsBtn");
+      const saveSettingsBtn = document.getElementById("saveSettingsBtn");
+
+      const tabMediaBtn = document.getElementById("tabMediaBtn");
+      const tabTextBtn = document.getElementById("tabTextBtn");
+      const tabGithubBtn = document.getElementById("tabGithubBtn");
+      const tabMedia = document.getElementById("tabMedia");
+      const tabText = document.getElementById("tabText");
+      const tabGithub = document.getElementById("tabGithub");
+
+      const photoUploadInput = document.getElementById("photoUploadInput");
+      const audioUploadInput = document.getElementById("audioUploadInput");
+      const inputGiftTitle = document.getElementById("inputGiftTitle");
+      const inputGiftSubtitle = document.getElementById("inputGiftSubtitle");
+      const inputMusicSrc = document.getElementById("inputMusicSrc");
+      const addSlideBtn = document.getElementById("addSlideBtn");
+      const slidesEditorList = document.getElementById("slidesEditorList");
+      const downloadHtmlBtn = document.getElementById("downloadHtmlBtn");
+      const toastEl = document.getElementById("toast");
+
+      // SVG Icons
+      const ICON_PLAY = '<svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+      const ICON_PAUSE = '<svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>';
+      const ICON_VOL = '<svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>';
+      const ICON_MUTE = '<svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>';
+
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.remove("hidden");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.add("hidden"), 3400);
+      }
+
+      // Gentle Web Audio API fallback synth (warm ambient chords)
+      let audioCtx = null;
+      let synthInterval = null;
+      let synthGain = null;
+      const CHORDS = [
+        [261.63, 329.63, 392.00, 493.88], // Cmaj7
+        [220.00, 261.63, 329.63, 392.00], // Am7
+        [174.61, 220.00, 261.63, 349.23], // Fmaj7
+        [196.00, 246.94, 293.66, 392.00]  // G6
+      ];
+      let chordStep = 0;
+
+      function startFallbackSynth() {
+        try {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (!AudioContextClass) return;
+          if (!audioCtx) {
+            audioCtx = new AudioContextClass();
+            synthGain = audioCtx.createGain();
+            synthGain.connect(audioCtx.destination);
+          }
+          if (audioCtx.state === "suspended") {
+            audioCtx.resume();
+          }
+          const vol = bgAudio.muted ? 0 : parseFloat(volumeSlider.value) * 0.14;
+          synthGain.gain.setValueAtTime(vol, audioCtx.currentTime);
+
+          stopFallbackSynth(false);
+          const playChord = () => {
+            if (!audioCtx || !synthGain) return;
+            const chord = CHORDS[chordStep % CHORDS.length];
+            chordStep++;
+            chord.forEach((freq, idx) => {
+              const osc = audioCtx.createOscillator();
+              const noteGain = audioCtx.createGain();
+              osc.type = "sine";
+              osc.frequency.setValueAtTime(freq, audioCtx.currentTime + idx * 0.12);
+              const t0 = audioCtx.currentTime + idx * 0.12;
+              noteGain.gain.setValueAtTime(0.0001, t0);
+              noteGain.gain.exponentialRampToValueAtTime(0.28, t0 + 0.35);
+              noteGain.gain.exponentialRampToValueAtTime(0.0001, t0 + 2.8);
+              osc.connect(noteGain);
+              noteGain.connect(synthGain);
+              osc.start(t0);
+              osc.stop(t0 + 2.9);
+            });
+          };
+          playChord();
+          synthInterval = setInterval(playChord, 3000);
+          state.usingFallbackSynth = true;
+          state.isMusicPlaying = true;
+          audioTrackName.textContent = "Мелодия-превью";
+          audioStatusText.textContent = "Загрузите MP3 для своей песни";
+          updateAudioUI();
+        } catch (e) {
+          // Ignore Web Audio blocks
+        }
+      }
+
+      function stopFallbackSynth(updateFlag = true) {
+        if (synthInterval) {
+          clearInterval(synthInterval);
+          synthInterval = null;
+        }
+        if (updateFlag) {
+          state.isMusicPlaying = false;
+          updateAudioUI();
+        }
+      }
+
+      function playMusic() {
+        const src = state.localAudioUrl || state.musicSrc;
+        if (src) {
+          if (bgAudio.getAttribute("src") !== src) {
+            bgAudio.src = src;
+          }
+          bgAudio.volume = parseFloat(volumeSlider.value);
+          const playPromise = bgAudio.play();
+          if (playPromise && typeof playPromise.then === "function") {
+            playPromise
+              .then(() => {
+                stopFallbackSynth(false);
+                state.usingFallbackSynth = false;
+                state.isMusicPlaying = true;
+                audioTrackName.textContent = state.musicTitle;
+                audioStatusText.textContent = state.localAudioUrl ? "Ваш загруженный трек" : "Играет музыка";
+                updateAudioUI();
+              })
+              .catch(() => {
+                startFallbackSynth();
+              });
+          }
+        } else {
+          startFallbackSynth();
+        }
+      }
+
+      function pauseMusic() {
+        bgAudio.pause();
+        stopFallbackSynth(true);
+        state.isMusicPlaying = false;
+        audioStatusText.textContent = "На паузе";
+        updateAudioUI();
+      }
+
+      function toggleMusic() {
+        if (state.isMusicPlaying) {
+          pauseMusic();
+        } else {
+          playMusic();
+        }
+      }
+
+      function updateAudioUI() {
+        audioBtnIcon.innerHTML = state.isMusicPlaying ? ICON_PAUSE : ICON_PLAY;
+        muteIcon.innerHTML = bgAudio.muted || parseFloat(volumeSlider.value) === 0 ? ICON_MUTE : ICON_VOL;
+        if (state.isMusicPlaying) {
+          eqIndicator.classList.add("eq-playing");
+          headerMusicLabel.textContent = "Пауза";
+        } else {
+          eqIndicator.classList.remove("eq-playing");
+          headerMusicLabel.textContent = "Музыка";
+        }
+      }
+
+      // Slideshow timer
+      let slideTimer = null;
+      let elapsedMs = 0;
+      const TICK_MS = 100;
+
+      function startSlideTimer() {
+        stopSlideTimer();
+        state.isPlayingSlide = true;
+        elapsedMs = 0;
+        updatePlayPauseUI();
+        slideTimer = setInterval(() => {
+          elapsedMs += TICK_MS;
+          const totalMs = state.slideDurationSec * 1000;
+          const pct = Math.min(100, (elapsedMs / totalMs) * 100);
+          slideProgressBar.style.width = pct + "%";
+          if (elapsedMs >= totalMs) {
+            elapsedMs = 0;
+            goToSlide(state.currentIndex + 1);
+          }
+        }, TICK_MS);
+      }
+
+      function stopSlideTimer() {
+        if (slideTimer) {
+          clearInterval(slideTimer);
+          slideTimer = null;
+        }
+        state.isPlayingSlide = false;
+        updatePlayPauseUI();
+      }
+
+      function toggleSlidePlayback() {
+        if (state.isPlayingSlide) {
+          stopSlideTimer();
+        } else {
+          startSlideTimer();
+        }
+      }
+
+      function updatePlayPauseUI() {
+        playPauseIcon.innerHTML = state.isPlayingSlide ? ICON_PAUSE : ICON_PLAY;
+        playPauseText.textContent = state.isPlayingSlide ? "Пауза" : "Старт";
+      }
+
+      function applySlideAnimation(el) {
+        el.classList.remove("anim-kenburns", "anim-fade", "anim-slide");
+        void el.offsetWidth;
+        if (state.transitionStyle === "kenburns") el.classList.add("anim-kenburns");
+        else if (state.transitionStyle === "slide") el.classList.add("anim-slide");
+        else el.classList.add("anim-fade");
+      }
+
+      function renderCurrentSlide() {
+        if (!state.slides.length) return;
+        const slide = state.slides[state.currentIndex];
+        slideCounterBadge.textContent = `${state.currentIndex + 1} / ${state.slides.length}`;
+        slideDateBadge.textContent = slide.date || `Момент ${state.currentIndex + 1}`;
+        slideTitle.textContent = slide.title || "";
+        slideCaption.textContent = slide.caption || "";
+        slideProgressBar.style.width = "0%";
+        elapsedMs = 0;
+
+        // Try loading image; fallback to placeholder if missing
+        slideImage.classList.add("hidden");
+        slidePlaceholder.classList.add("hidden");
+
+        const tempImg = new Image();
+        tempImg.onload = () => {
+          slideImage.src = slide.src;
+          slideImage.classList.remove("hidden");
+          slidePlaceholder.classList.add("hidden");
+          applySlideAnimation(slideImage);
+        };
+        tempImg.onerror = () => {
+          slideImage.classList.add("hidden");
+          slidePlaceholder.classList.remove("hidden");
+          slidePlaceholder.classList.add("flex");
+          placeholderFileLabel.textContent = slide.src || `photos/${state.currentIndex + 1}.jpg`;
+          applySlideAnimation(slidePlaceholder);
+        };
+        tempImg.src = slide.src;
+
+        // Confetti on last slide once
+        if (state.currentIndex === state.slides.length - 1 && !state.hasShownConfetti && typeof confetti === "function") {
+          state.hasShownConfetti = true;
+          try {
+            confetti({ particleCount: 55, spread: 65, origin: { y: 0.7 } });
+          } catch (e) {}
+        }
+
+        renderThumbnails();
+      }
+
+      function goToSlide(idx) {
+        if (!state.slides.length) return;
+        state.currentIndex = (idx + state.slides.length) % state.slides.length;
+        renderCurrentSlide();
+      }
+
+      function renderThumbnails() {
+        thumbnailStrip.innerHTML = "";
+        state.slides.forEach((slide, idx) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          const active = idx === state.currentIndex;
+          btn.className = `relative shrink-0 h-14 w-20 sm:h-16 sm:w-24 rounded-xl overflow-hidden border transition ${
+            active ? "border-amber-400 ring-2 ring-amber-400/30" : "border-white/10 opacity-65 hover:opacity-100"
+          } bg-[#1c1815] flex items-center justify-center`;
+
+          const img = document.createElement("img");
+          img.src = slide.src;
+          img.alt = slide.title || `Слайд ${idx + 1}`;
+          img.className = "h-full w-full object-cover";
+          img.onerror = () => {
+            img.remove();
+            const span = document.createElement("span");
+            span.className = "text-[11px] font-medium text-amber-200/80 px-1 truncate";
+            span.textContent = `#${idx + 1}`;
+            btn.appendChild(span);
+          };
+
+          btn.appendChild(img);
+          btn.addEventListener("click", () => {
+            goToSlide(idx);
+          });
+          thumbnailStrip.appendChild(btn);
+        });
+      }
+
+      function renderHeaderAndCover() {
+        headerTitle.textContent = state.title;
+        coverTitle.textContent = state.title;
+        coverSubtitle.textContent = state.subtitle;
+        document.title = state.title;
+      }
+
+      // Open slideshow
+      function openSlideshow() {
+        coverScreen.classList.add("hidden");
+        slideshowScreen.classList.remove("hidden");
+        slideshowScreen.classList.add("flex");
+        renderCurrentSlide();
+        startSlideTimer();
+        playMusic();
+        if (typeof confetti === "function") {
+          try {
+            confetti({ particleCount: 40, spread: 60, origin: { y: 0.65 } });
+          } catch (e) {}
+        }
+      }
+
+      // Modal & Tabs
+      function openSettings(tabName = "media") {
+        inputGiftTitle.value = state.title;
+        inputGiftSubtitle.value = state.subtitle;
+        inputMusicSrc.value = state.musicSrc;
+        renderSlidesEditor();
+        switchTab(tabName);
+        settingsModal.classList.remove("hidden");
+        settingsModal.classList.add("flex");
+      }
+
+      function closeSettings() {
+        settingsModal.classList.add("hidden");
+        settingsModal.classList.remove("flex");
+      }
+
+      function switchTab(name) {
+        const tabs = {
+          media: [tabMediaBtn, tabMedia],
+          text: [tabTextBtn, tabText],
+          github: [tabGithubBtn, tabGithub]
+        };
+        Object.keys(tabs).forEach((k) => {
+          const [btn, panel] = tabs[k];
+          if (k === name) {
+            btn.classList.add("border-amber-400", "text-amber-300");
+            btn.classList.remove("border-transparent", "text-[#a89b8c]");
+            panel.classList.remove("hidden");
+          } else {
+            btn.classList.remove("border-amber-400", "text-amber-300");
+            btn.classList.add("border-transparent", "text-[#a89b8c]");
+            panel.classList.add("hidden");
+          }
+        });
+      }
+
+      function renderSlidesEditor() {
+        slidesEditorList.innerHTML = "";
+        state.slides.forEach((slide, idx) => {
+          const card = document.createElement("div");
+          card.className = "rounded-2xl border border-white/10 bg-black/25 p-3.5 space-y-2.5";
+
+          const topRow = document.createElement("div");
+          topRow.className = "flex items-center justify-between gap-2";
+          const label = document.createElement("span");
+          label.className = "text-xs font-semibold text-amber-300";
+          label.textContent = `Слайд ${idx + 1}`;
+          topRow.appendChild(label);
+
+          if (state.slides.length > 1) {
+            const delBtn = document.createElement("button");
+            delBtn.type = "button";
+            delBtn.className = "text-xs text-red-400 hover:text-red-300";
+            delBtn.textContent = "Удалить";
+            delBtn.addEventListener("click", () => {
+              state.slides.splice(idx, 1);
+              if (state.currentIndex >= state.slides.length) {
+                state.currentIndex = Math.max(0, state.slides.length - 1);
+              }
+              renderSlidesEditor();
+              renderCurrentSlide();
+            });
+            topRow.appendChild(delBtn);
+          }
+
+          const grid = document.createElement("div");
+          grid.className = "grid gap-2 sm:grid-cols-2";
+
+          const dateInput = document.createElement("input");
+          dateInput.type = "text";
+          dateInput.placeholder = "Дата / год (напр. 2022)";
+          dateInput.value = slide.date || "";
+          dateInput.className = "rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none";
+          dateInput.addEventListener("input", (e) => { slide.date = e.target.value; });
+
+          const titleInput = document.createElement("input");
+          titleInput.type = "text";
+          titleInput.placeholder = "Заголовок момента";
+          titleInput.value = slide.title || "";
+          titleInput.className = "rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none";
+          titleInput.addEventListener("input", (e) => { slide.title = e.target.value; });
+
+          grid.appendChild(dateInput);
+          grid.appendChild(titleInput);
+
+          const captionInput = document.createElement("input");
+          captionInput.type = "text";
+          captionInput.placeholder = "Тёплая подпись...";
+          captionInput.value = slide.caption || "";
+          captionInput.className = "w-full rounded-lg border border-white/10 bg-black/30 px-2.5 py-1.5 text-xs text-[#f5efe6] focus:border-amber-400 focus:outline-none";
+          captionInput.addEventListener("input", (e) => { slide.caption = e.target.value; });
+
+          card.appendChild(topRow);
+          card.appendChild(grid);
+          card.appendChild(captionInput);
+          slidesEditorList.appendChild(card);
+        });
+      }
+
+      // Local Photo Upload
+      photoUploadInput.addEventListener("change", (e) => {
+        const files = Array.from(e.target.files || []);
+        if (!files.length) return;
+
+        const newSlides = files.map((file, idx) => ({
+          id: Date.now() + idx,
+          src: URL.createObjectURL(file),
+          date: `Фото ${idx + 1}`,
+          title: file.name.replace(/\.[^/.]+$/, ""),
+          caption: "Тёплое воспоминание вместе с папой"
+        }));
+
+        state.slides = newSlides;
+        state.currentIndex = 0;
+        renderSlidesEditor();
+        showToast(`Загружено фотографий: ${files.length}`);
+        if (coverScreen.classList.contains("hidden")) {
+          renderCurrentSlide();
+        } else {
+          closeSettings();
+          openSlideshow();
+        }
+      });
+
+      // Local Audio Upload
+      audioUploadInput.addEventListener("change", (e) => {
+        const file = (e.target.files || [])[0];
+        if (!file) return;
+        state.localAudioUrl = URL.createObjectURL(file);
+        state.musicTitle = file.name.replace(/\.[^/.]+$/, "");
+        showToast(`Трек «${state.musicTitle}» подключён`);
+        playMusic();
+      });
+
+      // Export updated index.html with edited GIFT_CONFIG
+      downloadHtmlBtn.addEventListener("click", () => {
+        const exportConfig = {
+          title: state.title,
+          subtitle: state.subtitle,
+          authorSign: GIFT_CONFIG.authorSign,
+          musicSrc: state.musicSrc,
+          musicTitle: state.musicTitle,
+          slideDurationSec: state.slideDurationSec,
+          transitionStyle: state.transitionStyle,
+          slides: state.slides.map((s, idx) => ({
+            id: idx + 1,
+            src: s.src.startsWith("blob:") ? `photos/${idx + 1}.jpg` : s.src,
+            date: s.date,
+            title: s.title,
+            caption: s.caption
+          }))
+        };
+
+        const rawHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+        const replacement = `<script id="gift-config-script">\n    const GIFT_CONFIG = ${JSON.stringify(exportConfig, null, 6)};\n  <\/script>`;
+        const updatedHtml = rawHtml.replace(
+          /<script id="gift-config-script">[\s\S]*?<\/script>/,
+          replacement
+        );
+
+        const blob = new Blob([updatedHtml], { type: "text/html;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "index.html";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast("Файл index.html скачан! Загрузите его на GitHub.");
+      });
+
+      // Event Listeners
+      startGiftBtn.addEventListener("click", openSlideshow);
+      coverUploadBtn.addEventListener("click", () => openSettings("media"));
+      placeholderQuickUpload.addEventListener("click", () => openSettings("media"));
+
+      backToCoverBtn.addEventListener("click", () => {
+        stopSlideTimer();
+        slideshowScreen.classList.add("hidden");
+        slideshowScreen.classList.remove("flex");
+        coverScreen.classList.remove("hidden");
+      });
+
+      prevSlideBtn.addEventListener("click", () => goToSlide(state.currentIndex - 1));
+      nextSlideBtn.addEventListener("click", () => goToSlide(state.currentIndex + 1));
+      playPauseSlideBtn.addEventListener("click", toggleSlidePlayback);
+
+      speedSelect.addEventListener("change", (e) => {
+        state.slideDurationSec = parseInt(e.target.value, 10) || 5;
+        if (state.isPlayingSlide) startSlideTimer();
+      });
+
+      effectSelect.addEventListener("change", (e) => {
+        state.transitionStyle = e.target.value;
+        renderCurrentSlide();
+      });
+
+      headerMusicBtn.addEventListener("click", toggleMusic);
+      audioPlayBtn.addEventListener("click", toggleMusic);
+
+      muteBtn.addEventListener("click", () => {
+        bgAudio.muted = !bgAudio.muted;
+        if (synthGain && audioCtx) {
+          synthGain.gain.setValueAtTime(bgAudio.muted ? 0 : parseFloat(volumeSlider.value) * 0.14, audioCtx.currentTime);
+        }
+        updateAudioUI();
+      });
+
+      volumeSlider.addEventListener("input", (e) => {
+        const val = parseFloat(e.target.value);
+        bgAudio.volume = val;
+        if (val > 0 && bgAudio.muted) bgAudio.muted = false;
+        if (synthGain && audioCtx) {
+          synthGain.gain.setValueAtTime(bgAudio.muted ? 0 : val * 0.14, audioCtx.currentTime);
+        }
+        updateAudioUI();
+      });
+
+      fullscreenBtn.addEventListener("click", () => {
+        try {
+          if (!document.fullscreenElement) {
+            stageContainer.requestFullscreen();
+          } else {
+            document.exitFullscreen();
+          }
+        } catch (err) {
+          showToast("Полноэкранный режим недоступен в этом окне");
+        }
+      });
+
+      openSettingsBtn.addEventListener("click", () => openSettings("media"));
+      closeSettingsBtn.addEventListener("click", closeSettings);
+      saveSettingsBtn.addEventListener("click", () => {
+        state.title = inputGiftTitle.value.trim() || state.title;
+        state.subtitle = inputGiftSubtitle.value.trim() || state.subtitle;
+        state.musicSrc = inputMusicSrc.value.trim() || state.musicSrc;
+        renderHeaderAndCover();
+        if (!coverScreen.classList.contains("hidden")) {
+          // stay on cover
+        } else {
+          renderCurrentSlide();
+        }
+        closeSettings();
+        showToast("Изменения применены");
+      });
+
+      tabMediaBtn.addEventListener("click", () => switchTab("media"));
+      tabTextBtn.addEventListener("click", () => switchTab("text"));
+      tabGithubBtn.addEventListener("click", () => switchTab("github"));
+
+      addSlideBtn.addEventListener("click", () => {
+        const nextNum = state.slides.length + 1;
+        state.slides.push({
+          id: Date.now(),
+          src: `photos/${nextNum}.jpg`,
+          date: `Момент ${nextNum}`,
+          title: "Новое воспоминание",
+          caption: "Тёплый момент, который хочется сохранить."
+        });
+        renderSlidesEditor();
+      });
+
+      // Keyboard navigation
+      document.addEventListener("keydown", (e) => {
+        if (settingsModal.classList.contains("flex")) return;
+        if (slideshowScreen.classList.contains("hidden")) return;
+        if (e.key === "ArrowRight") goToSlide(state.currentIndex + 1);
+        else if (e.key === "ArrowLeft") goToSlide(state.currentIndex - 1);
+        else if (e.key === " ") {
+          e.preventDefault();
+          toggleSlidePlayback();
+        }
+      });
+
+      // Touch swipe support
+      let touchStartX = 0;
+      stageContainer.addEventListener("touchstart", (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+      stageContainer.addEventListener("touchend", (e) => {
+        const diff = e.changedTouches[0].screenX - touchStartX;
+        if (Math.abs(diff) > 45) {
+          if (diff < 0) goToSlide(state.currentIndex + 1);
+          else goToSlide(state.currentIndex - 1);
+        }
+      }, { passive: true });
+
+      // Init
+      renderHeaderAndCover();
+      updatePlayPauseUI();
+      updateAudioUI();
+    })();
+  </script>
+
+</body></html>
